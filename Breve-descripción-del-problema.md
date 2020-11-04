@@ -30,4 +30,4 @@ Para el desarrollo del proyecto se utiliza las prácticas de programación de:
 * Planificación y Modelización 
 * Patrones de Diseño
 * Estructuras de Datos Abstractas 
-Por último la planificación y modelización del proyecto se realiza a través de AzureDevops.
+Por último para la planificación y modelización del proyecto se realiza con AzureDevops.
