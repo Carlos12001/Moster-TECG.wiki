@@ -1,1 +1,1 @@
-[My Diagram Class](https://github.com/Carlos12001/Moster-TECG/issues/1#issue-735770820)
+![DiagramClass](https://user-images.githubusercontent.com/62664256/98063763-65be0d80-1e16-11eb-93e7-9d8959b988dc.png)
