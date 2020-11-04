@@ -1,1 +1,1 @@
-ññ
+[My Diagram Class](documentation/DiagramClass.png)
