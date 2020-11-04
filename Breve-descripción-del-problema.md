@@ -1,1 +1,31 @@
-El proyecto es un juego de Mesa. Dicho juego trata de cartas de invocación de monstruos, el juego va a tener modalidad 1v1 donde cada jugador va a tener un deck de cartas que puede invocar para pelear contra el deck del contrincante, el jugador que gana es el que baja en su totalidad la vida del oponente.
+# ¿De qué trata?
+
+El proyecto es un juego de Mesa. El juego trata de invocación de cartas  de monstruos, cual es una modalidad 1v1 donde cada jugador tiene un deck de cartas y una mano de cartas la cual invoca una carta para pelear contra contrincante, el jugador que gana es el que baja en su totalidad la vida del oponente.
+
+***
+# Características básicas del juego
+
+El juego esta basado en gameplay del juego Yu-Gi-Oh Monsters Game, por ende las partes fundamentales que conforman el juego son:
+1. Cartas
+2. Mano de Cartas
+3. Deck de Cartas
+4. Coste de Cartas("Maná")
+5. Vida del Jugador
+6. Historial de Jugadas
+
+# Aspectos técnicos del proyecto
+
+El lenguaje que se utiliza para desarrollar el proyecto es Java, además se utiliza la biblioteca  por defecto de Java y de importar las bibliotecas externas:
+* JavaFX
+* Jackson
+
+La encargada de todo despliegue gráfico del programa es JavaFX, dicha biblioteca se utiliza con la aplicación Scene Builder. Con el fin brindar simplificar la programación de la Interfaz del juego.
+
+La comunicación entre los jugadores, se realiza por una comunicación de Sockets Java. Los mensajes que se envía o se reciben, se encuentran en formato JSON, serializar y deserializar se utiliza la biblioteca de Jackson para poder realizar dicha acción.
+
+# Implantación de lo aprendido en el curso CE1103
+Con el propósito de implementar lo enseñado por el profesor se utilizará:
+* Programación Orientada a Objetos
+* Diagramas de Clase
+* Planificación y Modelización 
+* Estructuras de Datos Abstractas 
