@@ -1,5 +1,3 @@
-***
-
 # ¿De qué trata?
 
 El proyecto es un juego de Mesa. El juego trata de invocación de cartas  de monstruos, cual es una modalidad 1v1 donde cada jugador tiene un deck de cartas y una mano de cartas la cual invoca una carta para pelear contra contrincante, el jugador que gana es el que baja en su totalidad la vida del oponente.
