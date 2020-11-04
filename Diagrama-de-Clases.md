@@ -1,1 +1,1 @@
-[My Diagram Class](documentation/DiagramClass.png)
+[My Diagram Class](https://github.com/Carlos12001/Moster-TECG/issues/1#issue-735770820)
