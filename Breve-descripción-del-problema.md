@@ -23,9 +23,11 @@ La encargada de todo despliegue gráfico del programa es JavaFX, dicha bibliotec
 
 La comunicación entre los jugadores, se realiza por una comunicación de Sockets Java. Los mensajes que se envía o se reciben, se encuentran en formato JSON, serializar y deserializar se utiliza la biblioteca de Jackson para poder realizar dicha acción.
 
-# Implantación de lo aprendido en el curso CE1103
-Con el propósito de implementar lo enseñado por el profesor se utilizará:
+# Implantación de elementos del curso CE1103
+Para el desarrollo del proyecto se utiliza las prácticas de programación de:
 * Programación Orientada a Objetos
 * Diagramas de Clase
 * Planificación y Modelización 
+* Patrones de Diseño
 * Estructuras de Datos Abstractas 
+Por último la planificación y modelización del proyecto se realiza a través de AzureDevops.
