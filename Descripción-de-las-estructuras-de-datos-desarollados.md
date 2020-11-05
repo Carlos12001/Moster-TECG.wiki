@@ -99,4 +99,4 @@ Por su lado la pila tienen los atributos básicos de una pila que utliza arreglo
 
 # Porqué se crearon dichos métodos
 
-Todos los métodos de las cartas son utilizados para el funcionamiento del juego, a cabe agregar que estas clases solo almacenan cartas y características. Por lo cuál la interacción con la interfaz gráfica se realiza solo mostrando dichas características en los atributos del GameController, con el fin que el usuario visulice dichas características.
+Todos los métodos de las cartas son utilizados para el funcionamiento del juego, a cabe agregar que estas clases solo almacenan cartas y características. Por lo cuál la interacción con la interfaz gráfica se realiza solo mostrando dichas características en los atributos del GameController, con el fin que el usuario las pueda visualizar.
