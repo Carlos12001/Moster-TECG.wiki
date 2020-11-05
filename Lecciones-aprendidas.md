@@ -4,6 +4,9 @@ Por mi parte con este proyecto aprendí como sobre el uso del tiempo. Ya que hub
 
 Con respecto al código, noté como en Java el realizar un buen manejo de datos es vital para el desarrollo de un buen proyecto. Ya que había momento los cuáles el código no compilada, eso era debido por un mal manejo de datos.
 
+
 # Lecciones Aprendidas por Ignacio Calderón Díaz
 
 ...
+
+![](https://aacclarebeliondeltalento.files.wordpress.com/2015/07/lessons-learned.jpg?w=620)
