@@ -10,3 +10,5 @@ Con respecto al código, noté como en Java el realizar un buen manejo de datos 
 ...
 
 ![](https://aacclarebeliondeltalento.files.wordpress.com/2015/07/lessons-learned.jpg?w=620)
+
+`Ilustración 7.1: Lecciones Aprendidas`
