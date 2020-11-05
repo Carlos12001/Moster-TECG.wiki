@@ -1,1 +1,0 @@
-[Descripción del Problema](https://github.com/Carlos12001/Moster-TECG/wiki/Breve-descripci%C3%B3n-del-problema)
