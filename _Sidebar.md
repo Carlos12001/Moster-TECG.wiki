@@ -4,9 +4,9 @@
 
 1. [Diagrama de Clases](https://github.com/Carlos12001/Moster-TECG/wiki/Diagrama-de-Clases)
 
-1. [Descripción de las estructuras de datos desarrollados](https://github.com/Carlos12001/Moster-TECG/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarollados)
+1. [Descripción de las estructuras de datos desarrollados](https://github.com/Carlos12001/Moster-TECG/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrollados)
 
-1. [Descripción detallada de los algoritmos desarrolladas](https://github.com/Carlos12001/Moster-TECG/wiki/Descripci%C3%B3n-detallada-de-los-algoritmos-desarolladas)
+1. [Descripción detallada de los algoritmos desarrolladas](https://github.com/Carlos12001/Moster-TECG/wiki/Descripci%C3%B3n-detallada-de-los-algoritmos-desarrollodas)
 
 1. [Diagrama de Iteraciones](https://github.com/Carlos12001/Moster-TECG/wiki/Planificaci%C3%B3n-y-Modulalizaci%C3%B3n)
 
