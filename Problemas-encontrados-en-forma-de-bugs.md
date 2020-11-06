@@ -8,3 +8,7 @@ Es cuando tratas de unir a una partida la cuál en ese momento se está jugando.
 
 # Bug Jugador Desconectado
 Si el oponente se desconecta de la partida, este deja en espera al otro jugador. Sin que este pueda realizar ninguna otra acción.
+
+![image](https://user-images.githubusercontent.com/62664256/98316073-50281f80-1f9f-11eb-8162-b1ffe26c901d.png)
+
+`Ilustración7.1: Bug 2`
