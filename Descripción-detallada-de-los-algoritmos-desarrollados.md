@@ -55,7 +55,7 @@ Al iniciar el juego es necesario tener una interfaz que permita al jugador escog
 
 Cuando el jugador presiona el botón que dice “crear partida” se ejecuta el método “handleCreateServer(ActionEvent event)” el cual primero crea la instancia del singleton Game, utilizando el nombre del jugador y el tipo de conexión “SERVER”. Después se indica al jugador que debe esperar que se conecte otro jugador a su partida, es por ello por lo que se actualiza la interfaz indicando el IP y el puerto que el oponente debe colocar para conectarse. Finalmente, se inicia el servidor y se pone a la escucha en el puerto indicado en pantalla. 
 
-*Unirse a una partida
+* Unirse a una partida
 
 Por otra parte, si el jugador desea unirse a una partida se repite el proceso de crear la instancia del singleton Game, con tipo de conexión “CLIENT”, mediante el método “handleJoinServer(ActionEvent event)”. Seguidamente, se habilita en la interfaz dos entradas de texto donde el jugador debe indicar el IP y el puerto al cual se quiere unir, esta información es necesaria para el método “handleInitGame(ActionEvent event)” el cual se encarga de crear la conexión con el servidor y cambiar la vista de la aplicación por la vista del juego. 
 
