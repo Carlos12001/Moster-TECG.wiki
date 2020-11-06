@@ -84,3 +84,9 @@ Es importante destacar que las cartas en sí almacenan la información necesaria
 ## Game
 
 Cuando la partida es iniciada, esta clase se encarga de manejar todos los objetos necesarios para tener un juego, es decir, maneja el jugador, las cartas, la vida, maná y los Jackson. El método constructor es privado, como ya se menciono antes, este es un singleton. Esta clase, contiene setters y getters, los cuales sirven para obtener desde el nombre del jugador hasta obtener el tipo de conexión. Un método que cabe resaltar es “setUpdateInfo(UpdateInfo updateInfo)” el cual recibe como parámetro un objeto UpdateInfo el cual es una clase con la nueva información, así que este método permite actualizar toda la información del juego cada ves que se realiza una jugada. Pero ¿cómo se envía esta información? Como se mencionó anteriormente, las dos aplicaciones se comunican mediante sockets, pero si se pasara la información String por String no seria tan eficiente. Es por ello por lo que se decidió utilizar una librería llamada Jackson, la cual permite serializar y deserializar la información. Esta enviar archivos tipo JSON y ser interpretados en la aplicación del contrincante. El método “generateJackson()” se encarga de leer el archivo JSON y generar el String serializado para que este sea enviado mediante el socket. 
+
+* Inicializar las estructuras de datos
+
+Hay dos estructuras de datos que necesitan se inicializadas, para que los jugadores puedan comenzar a jugar. Que son la pila y la lista circular, en estos métodos ( initDeckCard() y initHandCard() ) se cargan los datos básicos de las cartas como el código, la imagen, la categoría y el costo de mana de cada carta. Luego crea 16 cartas para la pila y 4 cartas para la lista circular, estas cartas son aleatorias por lo cual pueden tocar de los 3 tipos de cartas.
+
+
