@@ -60,9 +60,6 @@ Cuando el jugador presiona el botón que dice “crear partida” se ejecuta el 
 Por otra parte, si el jugador desea unirse a una partida se repite el proceso de crear la instancia del singleton Game, con tipo de conexión “CLIENT”, mediante el método “handleJoinServer(ActionEvent event)”. Seguidamente, se habilita en la interfaz dos entradas de texto donde el jugador debe indicar el IP y el puerto al cual se quiere unir, esta información es necesaria para el método “handleInitGame(ActionEvent event)” el cual se encarga de crear la conexión con el servidor y cambiar la vista de la aplicación por la vista del juego. 
 
 ## GameController
-Antes de comenzar es importante recordar aquí sólo llama a los métodos de otras clases, y obtiene la información necesaria para mostrarlo en pantalla. Por lo no confundir las acciones que realizan dichos métodos con las operaciones las estructuras de datos, ya que las operaciones de las estructuras de datos se encuentran en sus respectivas clases.
-
-## GameController
 
 Antes de comenzar es importante recordar aquí sólo llama a los métodos de otras clases, y obtiene la información necesaria para mostrarlo en pantalla. Por lo no confundir las acciones que realizan dichos métodos con las operaciones las estructuras de datos, ya que las operaciones de las estructuras de datos se encuentran en sus respectivas clases.
 
