@@ -45,6 +45,20 @@ Primero se debe crear una clase la cual tiene su método constructor de manera p
 # Clases destacables y métodos
 
 A continuación se dará una explicación de como los controladores utilizan la información de los modelos y algunos métodos especiales que se encargan del buen funcionamiento del videojuego.
+## MenuController 
+
+Al iniciar el juego es necesario tener una interfaz que permita al jugador escoger el tipo de conectividad que se desea. Para ello se realiza un menú que permita ingresar el nombre del jugador y escoger el tipo de conectividad que se quiera. 
+
+### Funcionamiento: MenuController
+
+* Crear partida 
+
+Cuando el jugador presiona el botón que dice “crear partida” se ejecuta el método “handleCreateServer(ActionEvent event)” el cual primero crea la instancia del singleton Game, utilizando el nombre del jugador y el tipo de conexión “SERVER”. Después se indica al jugador que debe esperar que se conecte otro jugador a su partida, es por ello por lo que se actualiza la interfaz indicando el IP y el puerto que el oponente debe colocar para conectarse. Finalmente, se inicia el servidor y se pone a la escucha en el puerto indicado en pantalla. 
+
+*Unirse a una partida
+
+Por otra parte, si el jugador desea unirse a una partida se repite el proceso de crear la instancia del singleton Game, con tipo de conexión “CLIENT”, mediante el método “handleJoinServer(ActionEvent event)”. Seguidamente, se habilita en la interfaz dos entradas de texto donde el jugador debe indicar el IP y el puerto al cual se quiere unir, esta información es necesaria para el método “handleInitGame(ActionEvent event)” el cual se encarga de crear la conexión con el servidor y cambiar la vista de la aplicación por la vista del juego. 
+
 ## GameController
 Antes de comenzar es importante recordar aquí sólo llama a los métodos de otras clases, y obtiene la información necesaria para mostrarlo en pantalla. Por lo no confundir las acciones que realizan dichos métodos con las operaciones las estructuras de datos, ya que las operaciones de las estructuras de datos se encuentran en sus respectivas clases.
 
@@ -70,3 +84,6 @@ Cuando el jugador decide terminar su jugada ya sea mandando una carta al contrin
 
 Es importante destacar que las cartas en sí almacenan la información necesaria para ejecutar acciones, sin embarga las cartas no son las ejecutan dichas acciones. Esto sucede ya que para ejecutar dichas acciones se tiene que interactuar con muchos atributos del GameController, por lo cual para poder realizar dichas acciones es imposible de modificar dichos atributos en otro lugar que no sea la clase, por lo cual se decidió manejar las acciones con un método llamado actionCard(), recibe como parámetro la acción a quien debe realizarse (si el que recibe o envia la carta) y la carta que ejecuta la acción. Este método cuenta con auxiliares para cada categoría de carta los cuales son: acctionHenchman, acctionSpelll y actionSecret.
 
+## Game
+
+Cuando la partida es iniciada, esta clase se encarga de manejar todos los objetos necesarios para tener un juego, es decir, maneja el jugador, las cartas, la vida, maná y los Jackson. El método constructor es privado, como ya se menciono antes, este es un singleton. Esta clase, contiene setters y getters, los cuales sirven para obtener desde el nombre del jugador hasta obtener el tipo de conexión. Un método que cabe resaltar es “setUpdateInfo(UpdateInfo updateInfo)” el cual recibe como parámetro un objeto UpdateInfo el cual es una clase con la nueva información, así que este método permite actualizar toda la información del juego cada ves que se realiza una jugada. Pero ¿cómo se envía esta información? Como se mencionó anteriormente, las dos aplicaciones se comunican mediante sockets, pero si se pasara la información String por String no seria tan eficiente. Es por ello por lo que se decidió utilizar una librería llamada Jackson, la cual permite serializar y deserializar la información. Esta enviar archivos tipo JSON y ser interpretados en la aplicación del contrincante. El método “generateJackson()” se encarga de leer el archivo JSON y generar el String serializado para que este sea enviado mediante el socket. 
