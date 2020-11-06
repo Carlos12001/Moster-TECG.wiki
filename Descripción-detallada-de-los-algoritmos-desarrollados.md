@@ -32,3 +32,7 @@ Este patrón de diseño creacional funciona creando una única instancia de un o
 ## ¿Cómo funciona?
 
 Primero se debe crear una clase la cual tiene su método constructor de manera privada, esto significa que solo se puede crear dentro de la misma clase. Luego se crea un método que verifique la existencia del objeto, es decir, verifica si ya existe una instancia de la clase. En caso de ya existir, este método retornaría la instancia. En caso de no existir, se crea la instancia desde el constructor privado y luego la retorna. De esta manera se puede acceder al objeto desde cualquier otro código. 
+
+![image](https://user-images.githubusercontent.com/53590021/98324047-d731c380-1fb0-11eb-8e46-aa5f77fca6df.png)
+
+`Ilustración 3.2: Singleton`
