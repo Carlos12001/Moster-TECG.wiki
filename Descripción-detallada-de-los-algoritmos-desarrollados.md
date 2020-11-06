@@ -40,3 +40,23 @@ Primero se debe crear una clase la cual tiene su método constructor de manera p
 # Clases destacables y métodos
 
 A continuación se dará una explicación de como los controladores utilizan la información de los modelos y algunos métodos especiales que se encargan del buen funcionamiento del videojuego.
+## GameController
+Antes de comenzar es importante recordar aquí sólo llama a los métodos de otras clases, y obtiene la información necesaria para mostrarlo en pantalla. Por lo no confundir las acciones que realizan dichos métodos con las operaciones las estructuras de datos, ya que las operaciones de las estructuras de datos se encuentran en sus respectivas clases.
+
+### Funcionamiento GameController
+
+* Eliminar cartas del deck y agregarlas al HandCardList
+
+El método addCardHandCard() es el encargado de eliminar la carta que se encontrada en el top de la pila y agregarlo a la lista circular. Tiene una lógica adicional que verifica que si la listas se encuentra llena en su capacidad o si la pila se encuentra vacía.
+
+* Mover el current de las listas
+
+Los métodos de handlePreCard (), handleNextCard (), son los se encuentran asociadas a la lista circular. Y los métodos handlePreHistory () y handleNextHistory (), son los estan asociados a lista circular. La diferencia entre ellos dos radica, que la lista doblemente enlazada evalúa la condición de que si encuentra al final de la lista, ya que en ese momento evitará que el usuario quiera seguir intentado en avanzar.
+
+* Eventos de lectura y escritura al otro jugador
+
+Cuando el jugador decide terminar su jugada ya sea mandando una carta al contrincante con los métodos de handleSend() y  handleSkipTurn (). El juego verifica primero si es posible mandar la carta, ya que puede suceder que no sea el turno, o que no tenga suficiente dinero, etc. Realiza la acción para que el usuario vea se ejecutó dicha acción como eliminando la carta que se envió, bloqueando la interfaz, ejecuta la carta que envió, entre otros. Luego se envía la información con métodos de escritura de sockets, seguidamente la interfaz se prepara ponerse al tanto cuando reciba la nueva información.  Lo métodos que realizan dichas acciones son recibeMessage () y recibeMessageAux (), estos últimos son los encargados de dicha acción. Cuando el otro juagador da fin a su jugada se llaman a los métodos de updateGUI(), GAMEOVER (), blockTurn (), actionCard(), estos métodos se ejecutan una vez que es recibido el mensaje. Esto se repite las veces sea necesario hasta llegar al fin de la partida.
+
+* Accciones de las cartas 
+
+Es importante destacar que las cartas en sí almacenan la información necesaria para ejecutar acciones, sin embarga las cartas no son las ejecutan dichas acciones. Esto sucede ya que para ejecutar dichas acciones se tiene que interactuar con muchos atributos del GameController, por lo cual para poder realizar dichas acciones es imposible de modificar dichos atributos en otro lugar que no sea la clase, por lo cual se decidió manejar las acciones con un método llamado actionCard(), la acción a quien debe realizarse y la carta que ejecuta la acción. Este método cuenta con auxiliares para cada categoría de carta(acctionHenchman, acctionSpelll y actionSecret)
