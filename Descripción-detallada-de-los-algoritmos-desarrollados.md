@@ -25,6 +25,11 @@ En este paquete es donde verdaderamente se encuentra el lógica del programa, ya
 
 En este hay solo archivos fmxl, que son lo encargados setear la base de la interfaz grafica, la cual se ira modificando en el controller según los eventos del juego.
 
+![image](https://user-images.githubusercontent.com/62664256/98329544-13b7ec00-1fbe-11eb-8e6f-32fbb6a87e22.png)
+
+`Ilustración 3.1: Paquetes del Proyecto`
+
+
 # Patrón de diseño Singleton
 
 Este patrón de diseño creacional funciona creando una única instancia de un objeto para así obtener la misma información desde cualquier otra parte del código. En el caso del Monster TECG! App, se crea el singleton llamado “Game”, el cual se llama en reiteradas ocasiones fuera de la misma clase. Es importante manéjalo en este tipo de estructura, ya que solo se puede tener la misma información en el juego para que este funcione de una manera eficiente, sin posibles errores. 
@@ -33,7 +38,7 @@ Este patrón de diseño creacional funciona creando una única instancia de un o
 
 Primero se debe crear una clase la cual tiene su método constructor de manera privada, esto significa que solo se puede crear dentro de la misma clase. Luego se crea un método que verifique la existencia del objeto, es decir, verifica si ya existe una instancia de la clase. En caso de ya existir, este método retornaría la instancia. En caso de no existir, se crea la instancia desde el constructor privado y luego la retorna. De esta manera se puede acceder al objeto desde cualquier otro código. 
 
-![image](https://user-images.githubusercontent.com/53590021/98324047-d731c380-1fb0-11eb-8e46-aa5f77fca6df.png)
+![image](https://user-images.githubusercontent.com/62664256/98329724-7e692780-1fbe-11eb-8bdc-91cae8119953.png)
 
 `Ilustración 3.2: Singleton`
 
