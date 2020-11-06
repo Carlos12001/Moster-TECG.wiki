@@ -37,6 +37,6 @@ Primero se debe crear una clase la cual tiene su método constructor de manera p
 
 `Ilustración 3.2: Singleton`
 
-# Clases Importante y métodos
+# Clases destables y métodos
 
 A continuación se dará una explicación de como los controladores utilizan la información de los modelos y algunos métodos especiales que se encargan del buen funcionamiento del videojuego.
