@@ -7,7 +7,9 @@ Con respecto al código, noté como en Java el realizar un buen manejo de datos 
 
 # Lecciones Aprendidas por Ignacio Calderón Díaz
 
-...
+Cuando recibimos las instrucciones del proyecto, fue un momento que tuve motivación ya que sabía que tenia que investigar sobre temas nuevos. Parte importante del proyecto fue la planificación, ya que a partir de ella se dividió el trabajo y realizó de manera progresiva. Si fue bastante bastante retador, hubo que hacer bastante depuración para lograr un proyecto exitoso. Se trató de seguir buenas practicas con respecto a la documentación  y a la codificación. Al momento de codificar, es importante utilizar Git Hub para dividir el código de una manera segura y saber donde se puede encontrar el problema. 
+
+En resumen, fue una experiencia retadora y una experiencia que nos permitió aprender más sobre Java. 
 
 ![](https://aacclarebeliondeltalento.files.wordpress.com/2015/07/lessons-learned.jpg?w=620)
 
