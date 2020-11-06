@@ -8,7 +8,7 @@
 
 1. [Descripción detallada de los algoritmos desarrolladas](https://github.com/Carlos12001/Moster-TECG/wiki/Descripci%C3%B3n-detallada-de-los-algoritmos-desarolladas)
 
-1. [Diagrama de Iteraciones](https://github.com/Carlos12001/Moster-TECG/wiki/Diagrama-de-Iteraciones)
+1. [Diagrama de Iteraciones](https://github.com/Carlos12001/Moster-TECG/wiki/Planificaci%C3%B3n-y-Modulalizaci%C3%B3n)
 
 1. [Lecciones aprendidas](https://github.com/Carlos12001/Moster-TECG/wiki/Lecciones-aprendidas)
 
