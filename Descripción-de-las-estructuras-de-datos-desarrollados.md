@@ -32,7 +32,7 @@ La lista doblemente enlazada se utiliza para manejar el historial de jugadas de 
 ![image](https://user-images.githubusercontent.com/62664256/98297899-c36b6a80-1f7a-11eb-8792-689cd996fded.png)
 
 
-`Ilustración2.1: HistoryList`
+`Ilustración 2.2: HistoryList`
 
 ### Descripción de la estructura de datos
 El nombre de la lista es "HistoryList", en ella se almacena  los nodos de la clase "HistoryNode". Estos nodos contiene la información como el tipo de carta que envió el otro jugador ("card", "cardcode") la ronda que se encontraban ("round") por úylimo, la vida y nombre ("senderLife", "reciberLife", "senderName", "reciberName") de ellos dos en ese momento. Además de contar con la referencia a los nodos "previous"y "next". Todos los atributos de "HistoryNode"  tienen sus metodos getters y setters. En la lista es donde se utilizan dichos métodos donde se setean las referencias y características de cada nodo. 
@@ -55,7 +55,7 @@ La lista circular doblemente enlazadas se utiliza para manejar la mano de cartas
 
 ![Captura de pantalla 2020-11-05 145054](https://user-images.githubusercontent.com/62664256/98294997-72597780-1f76-11eb-9f7f-ca61e671dc95.png)
 
-`Ilustración2.3: HandCardList`
+`Ilustración 2.3: HandCardList`
 
 ### Descripción de la estructura de datos
 El nombre de la lista es "HandCardList", en ella se almacena  los nodos de la clase "HandCardNode". Estos nodos contiene la información de la carta que tiene el jugador para emplear ("cardN"). Además de contar con la referencias a los nodos "previous" y "next". Todos los atributos de "HistoryCarsNode"  tienen sus metodos getters y setters. En la lista es donde se utilizan dichos métodos donde se setean las referencias y características de cada nodo. 
@@ -82,7 +82,7 @@ La pila se utilizan en el deck de cartas del juego, esto es porque se tienen que
 
 ![image](https://user-images.githubusercontent.com/62664256/98296505-a46bd900-1f78-11eb-9048-0536321bdfc4.png)
 
-`Ilustración2.4: DeckStack`
+`Ilustración 2.4: DeckStack`
 
 ### Descripción de la estructura de datos
 El nombre de la pila es "DeckStack", la pila está formada por un arreglo de tamaño 16, esto a que la pila no puede crecer más que eso, ya que son las caracteríticas del juego. 
