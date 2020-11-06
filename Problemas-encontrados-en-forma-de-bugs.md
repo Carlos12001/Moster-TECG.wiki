@@ -6,5 +6,5 @@ Es cuando tratas de unir a una partida la cuál en ese momento se está jugando.
 
 `Ilustración7.1: Bug 1`
 
-# Bug Puerto no Número
-Sucede cuando digitas un cualquier otra cosas que no sea un número en el textField del puerto.
+# Bug Jugador Desconectado
+Si el oponente se desconecta de la partida, este deja en espera al otro jugador. Sin que este pueda realizar ninguna otra acción.
