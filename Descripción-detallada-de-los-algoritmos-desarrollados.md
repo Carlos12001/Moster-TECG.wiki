@@ -1,7 +1,7 @@
 # Patron de Arquitectura
 La estructura del proyecto esta basado en el modelo de MVC(model-view-controller), además cuenta con otros paquetes como el data, images, y main. A continuación se explicará cada uno de los paquetes principales.
 
-## controller
+* controller
 
 El paquete tiene dos controladores de las dos vistas del juego, que son la MenuController y GameController, y es el encargado de utilizar todos la mayoría de métodos del modelo, este los traduce datos del modelo a la interfaz Gráfica.
 
@@ -23,4 +23,4 @@ En este paquete es donde verdaderamente se encuentra el lógica del programa, ya
 
 * view
 
-En este hay solo archivos fmxl, que son lo encargados setear la base de la interfaz grafica, la cual se ira modificando en el controller según los eventos del jeugo.
+En este hay solo archivos fmxl, que son lo encargados setear la base de la interfaz grafica, la cual se ira modificando en el controller según los eventos del juego.
