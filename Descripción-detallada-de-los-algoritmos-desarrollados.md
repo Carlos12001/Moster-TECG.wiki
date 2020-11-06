@@ -1,4 +1,4 @@
-# Patron de Arquitectura
+# Patrón de Arquitectura
 La estructura del proyecto esta basado en el modelo de MVC(model-view-controller), además cuenta con otros paquetes como el data, images, y main. A continuación se explicará cada uno de los paquetes principales.
 
 * controller
