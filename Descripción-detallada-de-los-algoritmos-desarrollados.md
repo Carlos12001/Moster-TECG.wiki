@@ -36,3 +36,7 @@ Primero se debe crear una clase la cual tiene su método constructor de manera p
 ![image](https://user-images.githubusercontent.com/53590021/98324047-d731c380-1fb0-11eb-8e46-aa5f77fca6df.png)
 
 `Ilustración 3.2: Singleton`
+
+# Clases Importante y métodos
+
+A continuación se dará una explicación de como los controladores utilizan la información de los modelos y algunos métodos especiales que se encargan del buen funcionamiento del videojuego.
